@@ -1,0 +1,8 @@
+dist/
+tests/out/
+out/
+renders/
+__pycache__/
+*.pyc
+.DS_Store
+*.blend1

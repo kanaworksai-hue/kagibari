@@ -1,0 +1,19 @@
+schema_version = "1.0.0"
+
+id = "kagibari"
+version = "1.0.0"
+name = "Kagibari"
+tagline = "One-click crochet amigurumi and plush look for any mesh and rig"
+maintainer = "Tokyo AI Visuals LLC"
+type = "add-on"
+website = "https://github.com/kanaworksai-hue/kagibari"
+
+tags = ["Geometry Nodes", "Material", "Render"]
+
+blender_version_min = "5.0.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 Tokyo AI Visuals LLC"]
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "/.git/", "*.zip", ".DS_Store"]
